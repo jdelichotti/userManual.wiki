@@ -1,0 +1,14 @@
+El modulo de Lumina Thin Client tiene como objetivo crear un entorno de trabajo en el cual cada usuario pueda personalizar la forma en la que combina distintas funcionalidades de la aplicacion para realizar las tareas del dia a dia.
+Estas funcioanlidades, que internamente se la denominan gadgets, son configuradas en los distintos dahsboards que cada usuario puede configurar.
+
+Actualmente los dashboards pueden incorporar los siguientes gadgets:
+* Cliente: Permite obtener informacion de un cliente, navegar sus portafolios de inversion y obtener datos referenciales.
+** Grillas
+** Proyeccion de Saldos:--
+** Grilla de Ordenes
+** Composicion del Portafolio
+* Captura de Ordenes:
+** Bonos
+** Acciones
+** Fondos
+** Depositos y Retiros**
