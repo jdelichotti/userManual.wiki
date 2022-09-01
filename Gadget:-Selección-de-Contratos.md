@@ -1,6 +1,6 @@
 **Objetivo:** Tener la posibilida de identificar....
 
-**_Descripción:_**
+**_Descripción_**
 
 Este Gadget permite seleccionar un contrato de la aplicación y poder navegar entre los portafolios que este tenga definido (esquema de contratos mixtos). 
 Esta información, al vincularla con otros gadgets, permite realizar diversas acciones. Algunos ejemplos son capturar órdenes de Venta/Compra, dar seguimiento al estado de las ordenes, o visualizar el poder de compra de los Contratos y Portafolios, entre otros gadgets que tiene la aplicación.
